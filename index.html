@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guoping Pan — Robotics &amp; Embodied AI</title>
+  <meta name="description" content="Guoping Pan, co-founder of Zerith Robotics and a Tsinghua University graduate. Selected research in robot learning, manipulation, and embodied AI.">
+  <link rel="canonical" href="https://guopingpan.github.io/">
+  <meta property="og:url" content="https://guopingpan.github.io/">
+  <meta property="og:image" content="https://guopingpan.github.io/assets/homepage/portrait-v2.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Guoping Pan — Robotics &amp; Embodied AI">
+  <meta property="og:description" content="Co-founder of Zerith Robotics. Research in robot learning and manipulation.">
+  <link rel="icon" href="./assets/homepage/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/homepage/site.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="wrap introduction" id="about" aria-labelledby="name">
+      <div class="profile">
+        <img class="profile-photo" src="./assets/homepage/portrait-v2.jpg" width="720" height="1080" alt="Guoping Pan in profile, wearing glasses and a black shirt" fetchpriority="high">
+        <h1 id="name">Guoping Pan</h1>
+        <p class="role">Co-founder</p>
+        <p class="affiliation"><a href="https://zerith.com/">Zerith Robotics</a></p>
+        <div class="profile-links">
+          <a href="mailto:panguoping02@gmail.com">Email</a>
+          <span aria-hidden="true">/</span>
+          <a href="https://github.com/GuoPingPan">GitHub</a>
+        </div>
+      </div>
+      <div class="biography">
+        <h2>About me</h2>
+        <p>I’m a co-founder of <a href="https://zerith.com/">Zerith Robotics</a>, working on robot learning and embodied intelligence.</p>
+        <p>I completed my master’s at Tsinghua University’s Shenzhen International Graduate School, advised by Prof. Houde Liu. Previously, I was a research intern at the Shanghai Qizhi Institute with Prof. Huazhe Xu. I’ve also contributed to <a href="https://github.com/open-mmlab">OpenMMLab</a> through the Open Source Promotion Plan.</p>
+        <p>My research interests include learning manipulation from human videos, whole-body loco-manipulation, and building robots that can generalize across tasks and embodiments.</p>
+        <p class="research-note"><span class="update-label">Latest · Nov 2026</span> <a href="https://www.zerith.com/blog/zerith-2-5/">ZERITH V2.5</a> explores how video-model priors can support action learning. Earlier work includes <a href="https://arxiv.org/abs/2610.21792">TDV</a> and <a href="https://locomanip-duet.github.io/">RoboDuet</a>.</p>
+      </div>
+    </section>
+
+    <section class="wrap research" id="research" aria-labelledby="research-title">
+      <div class="section-heading">
+        <div>
+          <h2 id="research-title">Selected research</h2>
+        </div>
+        <a class="text-link" href="#publications">More publications</a>
+      </div>
+      <!-- Featured papers: keep a descriptive alt text and the image's natural dimensions when swapping images. -->
+      <div class="featured">
+        <article class="work latest-work">
+          <figure class="work-media zerith-v25">
+            <a href="https://www.zerith.com/blog/zerith-2-5/" aria-label="ZERITH V2.5 project">
+              <img src="./assets/homepage/zerith-v25.jpg" width="1000" height="563" alt="ZERITH H1 robot fitting a plastic bag around a bin in a ZERITH V2.5 demonstration">
+            </a>
+          </figure>
+          <div class="work-body">
+            <p class="paper-kicker"><span class="badge">TECHNICAL REPORT · NOV 2026</span></p>
+            <h3><a href="https://www.zerith.com/blog/zerith-2-5/">ZERITH V2.5: From Predictive Power to Policy Learnability</a></h3>
+            <div class="work-foot">
+              <p class="credit">ZERITH Z-Lab</p>
+              <p class="summary">A video–action model that adapts video-generation priors before action learning, then reads intermediate video-model features to learn robot policies.</p>
+              <div class="resource-links">
+                <a href="https://www.zerith.com/blog/zerith-2-5/">Project</a>
+                <a href="https://www.zerith.com/blog/zerith-2-5/assets/ZERITH-V2.5-v1.0.pdf?v=d9d27454bf4e">Report</a>
+                <a href="https://github.com/ZERITH-ZLab/ZERITH-V2.5">Code</a>
+                <a href="https://huggingface.co/OpenZerith">Models</a>
+                <a href="https://huggingface.co/datasets/OpenZerith/Zerith-H1-1K">Dataset</a>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="work">
+          <figure class="work-media tdv">
+            <img src="./assets/homepage/tdv.jpg" width="1200" height="449" alt="TDV experiments with a robot arm across camera viewpoints and tabletop backgrounds">
+          </figure>
+          <div class="work-body">
+            <p class="paper-kicker"><span class="badge">PREPRINT · 2026</span><span>IMITATION LEARNING</span></p>
+            <h3><a href="https://arxiv.org/abs/2610.21792">Trajectory-based Diffusion from One-shot Human Video for Generalizable Manipulation</a></h3>
+            <div class="work-foot">
+              <p class="credit"><strong>Guoping Pan</strong>, Xinmiao Yu, Wannan Cao, Jincheng Li, Baolin Jiang, Yizhe Li, Yi Cheng, Houde Liu</p>
+
+              <p class="summary">Learns robot manipulation from a single human video by using hand and object trajectories as a shared representation.</p>
+              <div class="resource-links"><a href="https://arxiv.org/abs/2610.21792" aria-label="TDV paper on arXiv">arXiv <span aria-hidden="true">↗</span></a></div>
+            </div>
+          </div>
+        </article>
+        <article class="work">
+          <figure class="work-media roboduet">
+            <img class="paper-animation" src="./assets/homepage/roboduet-hamer.gif" data-motion="./assets/homepage/roboduet-hamer.gif" data-static="./assets/homepage/roboduet-hamer-poster.jpg" width="560" height="315" alt="User-provided video of a legged robot manipulating a hammer, shown as a looping GIF" decoding="async">
+            <figcaption><span>Project demo · GIF</span><button class="animation-toggle" type="button" aria-label="Pause roboduet animation" aria-pressed="false" hidden>Pause</button></figcaption>
+          </figure>
+          <div class="work-body">
+            <p class="paper-kicker"><span class="badge">IEEE RA-L · 2025</span><span>WHOLE-BODY CONTROL</span></p>
+            <h3><a href="https://locomanip-duet.github.io/">RoboDuet: Learning a Cooperative Policy for Whole-Body Legged Loco-Manipulation</a></h3>
+            <div class="work-foot">
+              <p class="credit"><strong>Guoping Pan</strong>*, Qingwei Ben*, Zhecheng Yuan, Guangqi Jiang, Yandong Ji, Shoujie Li, Jiangmiao Pang, Houde Liu, Huazhe Xu <span class="equal">(* equal contribution)</span></p>
+
+              <p class="summary">Pairs locomotion and arm policies so a quadruped can move and manipulate with coordinated whole-body control.</p>
+              <div class="resource-links">
+                <a href="https://doi.org/10.1109/LRA.2025.3551230" aria-label="RoboDuet published paper">Paper <span aria-hidden="true">↗</span></a>
+                <a href="https://locomanip-duet.github.io/" aria-label="RoboDuet project site">Project <span aria-hidden="true">↗</span></a>
+                <a href="https://github.com/locomanip-duet/RoboDuet" aria-label="RoboDuet source code">Code <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="publications" id="publications">
+        <h3>More publications</h3>
+        <!-- Add new papers by duplicating one complete publication list item. -->
+        <ol class="publication-list">
+          <li class="publication">
+            <a class="publication-image" href="https://arxiv.org/abs/2608.00730" aria-label="Read push-wiper paper">
+              <img src="./assets/homepage/push-wiper.jpg" width="1000" height="441" alt="Overview of Push-Wiper: segmented pushing trajectories and surface-aware robotic cleaning" loading="lazy" decoding="async">
+            </a>
+            <div class="publication-body">
+              <span class="venue">IROS 2026</span>
+              <h4><a href="https://arxiv.org/abs/2608.00730">Push-Wiper: Toward General-Purpose Robotic Cleaning across Varied Stains and Surfaces with Segmented Pushing Trajectories</a></h4>
+              <p>Renhao Lu, Mingxin Wang, Chenyang Cao, Yang Yang, <strong>Guoping Pan</strong>, Kangkang Dong, Yi Cheng, Houde Liu</p>
+              <div class="resource-links"><a href="https://arxiv.org/abs/2608.00730" aria-label="Push-Wiper paper on arXiv">arXiv <span aria-hidden="true">↗</span></a><a href="https://push-wiper.github.io/" aria-label="Push-Wiper project site">Project <span aria-hidden="true">↗</span></a></div>
+            </div>
+          </li>
+          <li class="publication">
+            <a class="publication-image" href="https://arxiv.org/abs/2606.31377" aria-label="Read stdr paper">
+              <img src="./assets/homepage/stdr.jpg" width="1000" height="471" alt="STDR framework for stage segmentation and dense visual reward learning" loading="lazy" decoding="async">
+            </a>
+            <div class="publication-body">
+              <span class="venue">arXiv 2026</span>
+              <h4><a href="https://arxiv.org/abs/2606.31377">Stage-Transition Dense Reward Modeling for Reinforcement Learning</a></h4>
+              <p>Yang Yang, Bingjie Chen, Zihan Wang, Yizhe Li, <strong>Guoping Pan</strong>, Yi Cheng, Houde Liu</p>
+              <div class="resource-links"><a href="https://arxiv.org/abs/2606.31377" aria-label="Stage-Transition Dense Reward Modeling paper on arXiv">arXiv <span aria-hidden="true">↗</span></a></div>
+            </div>
+          </li>
+          <li class="publication">
+            <a class="publication-image" href="https://arxiv.org/abs/2604.12872" aria-label="Read oval paper">
+              <img src="./assets/homepage/oval.jpg" width="1000" height="326" alt="OVAL lifelong object-goal navigation and memory in hotel environments" loading="lazy" decoding="async">
+            </a>
+            <div class="publication-body">
+              <span class="venue">arXiv 2026</span>
+              <h4><a href="https://arxiv.org/abs/2604.12872">OVAL: Open-Vocabulary Augmented Memory Model for Lifelong Object Goal Navigation</a></h4>
+              <p>Jiahua Pei, Yi Liu, <strong>Guoping Pan</strong>, Yuanhao Jiang, Houde Liu, Xueqian Wang</p>
+              <div class="resource-links"><a href="https://arxiv.org/abs/2604.12872" aria-label="OVAL paper on arXiv">arXiv <span aria-hidden="true">↗</span></a></div>
+            </div>
+          </li>
+          <li class="publication">
+            <a class="publication-image" href="https://arxiv.org/abs/2603.08342" aria-label="Read phaforce paper">
+              <img src="./assets/homepage/phaforce.jpg" width="1000" height="570" alt="PhaForce real-robot contact-rich manipulation tasks and phase transitions" loading="lazy" decoding="async">
+            </a>
+            <div class="publication-body">
+              <span class="venue">arXiv 2026</span>
+              <h4><a href="https://arxiv.org/abs/2603.08342">PhaForce: Phase-Scheduled Visual-Force Policy Learning with Slow Planning and Fast Correction for Contact-Rich Manipulation</a></h4>
+              <p>Mingxin Wang, Zhirun Yue, Renhao Lu, Yizhe Li, Zihan Wang, <strong>Guoping Pan</strong>, Kangkang Dong, Jun Cheng, Yi Cheng, Houde Liu</p>
+              <div class="resource-links"><a href="https://arxiv.org/abs/2603.08342" aria-label="PhaForce paper on arXiv">arXiv <span aria-hidden="true">↗</span></a></div>
+            </div>
+          </li>
+          <li class="publication">
+            <a class="publication-image" href="https://doi.org/10.1109/TRO.2024.3462931" aria-label="Read m3tac paper">
+              <img src="./assets/homepage/m3tac.jpg" width="1000" height="656" alt="M³Tac multispectral visuotactile sensor and its sensing capabilities" loading="lazy" decoding="async">
+            </a>
+            <div class="publication-body">
+              <span class="venue">IEEE T-RO 2024</span>
+              <h4><a href="https://doi.org/10.1109/TRO.2024.3462931">M³Tac: A Multispectral Multimodal Visuotactile Sensor With Beyond-Human Sensory Capabilities</a></h4>
+              <p>Shoujie Li, Haixin Yu, <strong>Guoping Pan</strong>, Huaze Tang, Jiawei Zhang, Linqi Ye, Xiao-Ping Zhang, Wenbo Ding</p>
+              <div class="resource-links"><a href="https://doi.org/10.1109/TRO.2024.3462931" aria-label="M³Tac published paper">Paper <span aria-hidden="true">↗</span></a></div>
+            </div>
+          </li>
+          <li class="publication">
+            <a class="publication-image" href="https://doi.org/10.1109/IROS58592.2024.10801507" aria-label="Read traversal paper">
+              <img src="./assets/homepage/traversal.jpg" width="1000" height="650" alt="Quadruped robot adapting its body posture to climb an obstacle" loading="lazy" decoding="async">
+            </a>
+            <div class="publication-body">
+              <span class="venue">IROS 2024</span>
+              <h4><a href="https://doi.org/10.1109/IROS58592.2024.10801507">Quadruped Robot Traversing 3D Complex Environments With Limited Perception</a></h4>
+              <p>Yi Cheng, Hang Liu, <strong>Guoping Pan</strong>, Houde Liu, Linqi Ye</p>
+              <div class="resource-links"><a href="https://doi.org/10.1109/IROS58592.2024.10801507" aria-label="Quadruped robot traversal published paper">Paper <span aria-hidden="true">↗</span></a></div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="wrap experience" id="experience" aria-labelledby="experience-title">
+      <h2 id="experience-title">Experience</h2>
+      <ol class="experience-list">
+        <li class="experience-item">
+          <div class="experience-meta">
+            <a class="institution-logo logo-zerith" href="https://zerith.com/" aria-label="Zerith Robotics website">
+              <img src="./assets/homepage/logos/zerith.png" alt="Zerith Robotics logo" width="144" height="52" loading="lazy">
+            </a>
+            <p class="experience-date">Present</p>
+          </div>
+          <div>
+            <h3>Co-founder</h3>
+            <p class="experience-organization"><a href="https://zerith.com/">Zerith Robotics</a></p>
+            <p class="experience-detail">Robot learning and embodied intelligence.</p>
+          </div>
+        </li>
+        <li class="experience-item">
+          <div class="experience-meta">
+            <a class="institution-logo logo-qizhi" href="https://www.sqz.ac.cn/" aria-label="Shanghai Qizhi Institute website">
+              <img src="./assets/homepage/logos/qizhi.svg" alt="Shanghai Qizhi Institute logo" width="144" height="52" loading="lazy">
+            </a>
+            <p class="experience-date">Summer 2023</p>
+          </div>
+          <div>
+            <h3>Research Intern</h3>
+            <p class="experience-organization">Shanghai Qizhi Institute</p>
+            <p class="experience-detail">Embodied intelligence and reinforcement learning. Advised by Prof. Huazhe Xu.</p>
+          </div>
+        </li>
+        <li class="experience-item">
+          <div class="experience-meta">
+            <a class="institution-logo logo-openmmlab" href="https://openmmlab.com/" aria-label="OpenMMLab website">
+              <img src="./assets/homepage/logos/openmmlab.png" alt="OpenMMLab logo" width="144" height="52" loading="lazy">
+            </a>
+            <p class="experience-date">Summer 2023</p>
+          </div>
+          <div>
+            <h3>Open Source Contributor · OSPP</h3>
+            <p class="experience-organization"><a href="https://github.com/open-mmlab">OpenMMLab</a></p>
+            <p class="experience-detail">Model packaging tools. Mentored by Haochen Ye.</p>
+          </div>
+        </li>
+        <li class="experience-item">
+          <div class="experience-meta">
+            <a class="institution-logo logo-extreme" href="https://www.extremevision.com.cn/" aria-label="Extreme Vision website">
+              <img src="./assets/homepage/logos/extreme.png" alt="Extreme Vision logo" width="144" height="52" loading="lazy">
+            </a>
+            <p class="experience-date">Spring 2023</p>
+          </div>
+          <div>
+            <h3>Intern</h3>
+            <p class="experience-organization">Extreme Vision Technology Co., Ltd.</p>
+            <p class="experience-detail">Neural-network-based computer vision applications.</p>
+          </div>
+        </li>
+      </ol>
+      <div class="education" aria-labelledby="education-title">
+        <h2 id="education-title">Education</h2>
+        <ul class="education-list">
+          <li>
+            <a class="institution-logo logo-tsinghua" href="https://www.tsinghua.edu.cn/" aria-label="Tsinghua University website">
+              <img src="./assets/homepage/logos/tsinghua.png" alt="Tsinghua University logo" width="144" height="52" loading="lazy">
+            </a>
+            <div class="education-copy"><h3>Tsinghua University</h3>
+            <p>Master’s in Artificial Intelligence · Shenzhen International Graduate School</p>
+            <p class="experience-detail">Advised by Prof. Houde Liu.</p></div>
+          </li>
+          <li>
+            <a class="institution-logo logo-xidian" href="https://www.xidian.edu.cn/" aria-label="Xidian University website">
+              <img src="./assets/homepage/logos/xidian.png" alt="Xidian University logo" width="144" height="52" loading="lazy">
+            </a>
+            <div class="education-copy"><h3>Xidian University</h3>
+            <p>Bachelor’s in Intelligence Science and Technology</p></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="wrap contact" id="contact" aria-labelledby="contact-title">
+      <div>
+        <h2 id="contact-title">Contact</h2>
+      </div>
+      <a class="email" href="mailto:panguoping02@gmail.com">panguoping02@gmail.com <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© 2026 Guoping Pan</span>
+      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+  <script src="./assets/homepage/site.js" defer></script>
+</body>
+</html>

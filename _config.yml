@@ -8,10 +8,10 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-title                    : "Guoping's Page"
+title                    : "Guoping Pan — Robotics & Embodied AI"
 title_separator          : "-"
 name                     : &name "Guoping Pan"
-description              : &description "personal description"
+description              : &description "Co-founder of Zerith Robotics. Research in robot learning, manipulation, and embodied AI."
 url                      : https://guopingpan.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "guopingpan/guopingpan.github.io"
@@ -21,12 +21,12 @@ repository               : "guopingpan/guopingpan.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "https://GuoPingPan.github.io/images/avater.jpg"
+  avatar           : "https://guopingpan.github.io/assets/homepage/portrait-v2.jpg"
   name             : "Guoping Pan"
   pronouns         : # example: "she/her"  
-  bio              : "Master Student, Tsinghua University"
+  bio              : "Co-founder, Zerith Robotics"
   location         : "Shenzhen, China"
-  employer         : "Tsinghua University"
+  employer         : "Zerith Robotics"
   uri              : # URL
   email            : "panguoping02@gmail.com" 
 
