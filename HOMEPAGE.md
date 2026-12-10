@@ -60,3 +60,17 @@ Experience 与 Education 的六个机构均使用公开的机构原始标识，�
 - Selected research 顶部新增 [ZERITH V2.5: From Predictive Power to Policy Learnability](https://www.zerith.com/blog/zerith-2-5/)，按官网标为 2026 年 11 月技术报告、团队署名 ZERITH Z-Lab。
 - 附上官网报告、代码、模型与数据集链接。配图来自[官方演示海报](https://www.zerith.com/blog/zerith-2-5/assets/img/bin_lining_hero-en-20261115.jpg)，已保存为本地 `zerith-v25.jpg`。
 - 页面背景、链接及少量装饰采用用户参考图的蓝紫色系；正文位于浅色阅读区域，姓名保持 27px。配色在 CSS 末尾的 Blue–violet palette 区块调整。
+
+
+## 2026-12-10 发表状态核对
+
+依据 [IROS 2026 官方论文索引](https://2026.ieee-iros.org/program/paper-index/)，以下四篇均已列入会议正式程序，页面统一标为 IROS 2026，并保留 arXiv 作为阅读入口：
+
+| 论文 | 官方论文编号 | 会议记录 |
+| --- | --- | --- |
+| TDV | 1267 | [官方索引](https://2026.ieee-iros.org/program/paper-index/#pi-nojs-1267) |
+| Push-Wiper | 2266 | [官方索引](https://2026.ieee-iros.org/program/paper-index/#pi-nojs-2266) |
+| STDR | 2333 | [官方索引](https://2026.ieee-iros.org/program/paper-index/#pi-nojs-2333) |
+| PhaForce | 1719 | [官方索引](https://2026.ieee-iros.org/program/paper-index/#pi-nojs-1719) |
+
+这里确认的是会议收录及报告安排；未将 arXiv DOI 误当作出版社 DOI，也未填写未经核实的卷期和页码。作者列表仍沿用所链接的 arXiv 版本。
