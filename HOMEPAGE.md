@@ -64,13 +64,13 @@ Experience 与 Education 的六个机构均使用公开的机构原始标识，�
 
 ## 2026-12-10 发表状态核对
 
-依据 [IROS 2026 官方论文索引](https://2026.ieee-iros.org/program/paper-index/)，以下四篇均已列入会议正式程序，页面统一标为 IROS 2026，并保留 arXiv 作为阅读入口：
+四篇论文的正式出版记录均已确认，主页统一标为 IROS 2026；标题、配图和 Paper 入口链接到 IEEE 正式 DOI，移除这四篇的 arXiv 入口。仍为预印本的 OVAL 保留 arXiv。
 
-| 论文 | 官方论文编号 | 会议记录 |
+| 论文 | IEEE 正式版本 | 官方会议记录 |
 | --- | --- | --- |
-| TDV | 1267 | [官方索引](https://2026.ieee-iros.org/program/paper-index/#pi-nojs-1267) |
-| Push-Wiper | 2266 | [官方索引](https://2026.ieee-iros.org/program/paper-index/#pi-nojs-2266) |
-| STDR | 2333 | [官方索引](https://2026.ieee-iros.org/program/paper-index/#pi-nojs-2333) |
-| PhaForce | 1719 | [官方索引](https://2026.ieee-iros.org/program/paper-index/#pi-nojs-1719) |
+| TDV | [DOI](https://doi.org/10.1109/iros61738.2026.11776999) | [#1267](https://2026.ieee-iros.org/program/paper-index/#pi-nojs-1267) |
+| Push-Wiper | [DOI](https://doi.org/10.1109/iros61738.2026.11777090) | [#2266](https://2026.ieee-iros.org/program/paper-index/#pi-nojs-2266) |
+| STDR | [DOI](https://doi.org/10.1109/iros61738.2026.11776321) | [#2333](https://2026.ieee-iros.org/program/paper-index/#pi-nojs-2333) |
+| PhaForce | [DOI](https://doi.org/10.1109/iros61738.2026.11776715) | [#1719](https://2026.ieee-iros.org/program/paper-index/#pi-nojs-1719) |
 
-这里确认的是会议收录及报告安排；未将 arXiv DOI 误当作出版社 DOI，也未填写未经核实的卷期和页码。作者列表仍沿用所链接的 arXiv 版本。
+正式 DOI 通过 Crossref 的 IEEE 出版记录按完整标题匹配确认。TDV 作者列表已同步正式版本的七位作者；正式记录不含 arXiv 版本中的 Jincheng Li，其余条目未改动作者。
